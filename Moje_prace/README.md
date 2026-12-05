@@ -22,3 +22,4 @@ git pull
 | 3 | [Převod teploty](Treti%20prace/prevod_teploty/prevod_teploty_projekt.md) – převod ze stupňů Celsia na Fahrenheity | 2026-11-26 |
 | 4 | [Kalkulačka](Treti%20prace/kalkulacka/kalkulacka_projekt.md) – základní výpočty se dvěma čísly | 2026-11-27 |
 | 5 | [Počítadlo slov](Ctvrta%20prace/pocitadlo_slov/pocitadlo_slov_projekt.md) – počet slov v zadaném textu | 2026-12-03 |
+| 6 | [Násobilka](Ctvrta%20prace/nasobilka/nasobilka_projekt.md) – násobky zadaného čísla od 1 do 10 | 2026-12-05 |
