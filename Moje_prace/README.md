@@ -25,3 +25,4 @@ git pull
 | 6 | [Násobilka](Ctvrta%20prace/nasobilka/nasobilka_projekt.md) – násobky zadaného čísla od 1 do 10 | 2026-12-05 |
 | 7 | [Kvíz](Ctvrta%20prace/kviz/kviz_projekt.md) – tři otázky s výběrem odpovědi | 2026-12-06 |
 | 8 | [Kámen, nůžky, papír](Sesta%20prace/kamen_nuzky_papir/kamen_nuzky_papir_projekt.md) – hra proti počítači | 2026-12-09 |
+| 9 | [Odpočet](Sesta%20prace/odpocet/odpocet_projekt.md) – časovač v terminálu | 2026-12-10 |
